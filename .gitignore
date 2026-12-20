@@ -1,0 +1,14 @@
+# Python environment and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+catboost_info/
+
+# Assessment data provided by Spotter (not shared publicly)
+raw/
+data/train_test.csv
+data/validation.csv
+data/validation_predictions_template.csv
+
+# Temporary Word files
+~$*
